@@ -237,11 +237,23 @@ def load_rules():
     return smart, global_rules
 
 
+def clean_proxy(p):
+    out = {}
+    for k, v in p.items():
+        if v is None:
+            continue
+        if isinstance(v, str) and k != "name" and v.strip().lower() in ("null", "none", ""):
+            continue
+        out[k] = v
+    return out
+
+
 def build_phone_config(proxies, rules):
     names = []
     used = set()
     out = []
     for p in proxies:
+        p = clean_proxy(p)
         nm = str(p.get("name") or "node")
         base = nm
         k = 2
@@ -255,7 +267,7 @@ def build_phone_config(proxies, rules):
         names.append(nm)
     groups = [
         {"name": "AUTO", "type": "url-test", "proxies": list(names),
-         "url": "https://www.gstatic.com/generate_204", "interval": 600, "tolerance": 80, "lazy": True},
+         "url": "https://www.gstatic.com/generate_204", "interval": 300, "tolerance": 50, "lazy": True},
         {"name": "SMART", "type": "select", "proxies": ["AUTO"] + list(names) + ["DIRECT"]},
         {"name": "GLOBAL_SELECT", "type": "select", "proxies": list(names) + ["DIRECT"]},
     ]
