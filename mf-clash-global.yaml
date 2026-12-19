@@ -1,0 +1,1236 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  - localhost.ptlogin2.qq.com
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  - https://doh.pub/dns-query
+  fallback:
+  - 8.8.8.8
+  - 1.1.1.1
+  - https://dns.google/dns-query
+  fallback-filter:
+    geoip: false
+    ipcidr:
+    - 240.0.0.0/4
+proxies:
+- name: PW-010-广东省广州市+腾讯云
+  type: vless
+  server: 08027.sdwan.digitaldashcloud.com
+  port: 5457
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: api.adidas.com
+  reality-opts:
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: 9da3779ceafd
+  flow: xtls-rprx-vision
+- name: NMW-166-🇰🇷[www.v2nodes.com] trojan-KR-...
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: RP-012-🇭🇰 香港|@ripaojiedian
+  server: 56481.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  client-fingerprint: chrome
+  udp: true
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: ZH-022-HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: RP-007-🇹🇼 台湾1|@ripaojiedian
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  udp: true
+- name: RP-005-🇯🇵 日本4|@ripaojiedian
+  server: 172.105.197.24
+  port: 443
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-004-🇹🇼 台湾|@ripaojiedian
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  client-fingerprint: chrome
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: RP-001-🇹🇼 台湾2|@ripaojiedian
+  server: a54ge.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  client-fingerprint: chrome
+  udp: true
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: NMW-165-🇭🇰[www.v2nodes.com] trojan-HK-...
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: RP-013-🇯🇵 日本5|@ripaojiedian
+  server: 139.162.91.209
+  port: 443
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-011-🇯🇵 日本2|@ripaojiedian
+  server: 139.162.91.137
+  port: 443
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-008-🇯🇵 日本1|@ripaojiedian
+  server: 45.76.100.165
+  port: 443
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-014-🇯🇵 日本|@ripaojiedian
+  server: 139.162.91.235
+  port: 443
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-000-🇯🇵 日本3|@ripaojiedian
+  server: 139.162.91.182
+  port: 443
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: ZH-026-KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: ZH-003-US - zhuhai.uk
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55008
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  udp: true
+  sni: atlus2.jueduibupao.top
+  skip-cert-verify: true
+- name: ZH-023-HK - zhuhai.uk 02
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  tls: true
+  sni: fan.240104.xyz
+  skip-cert-verify: true
+- name: ZH-017-TH - zhuhai.uk
+  type: socks5
+  server: 82.47.153.33
+  port: 42000
+  username: userZIsE
+  password: KsLwF8uu
+- alterId: 0
+  cipher: auto
+  name: NMW-192-🇬🇧 英国 | GBR 3
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-021-US - zhuhai.uk 04
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: 474562b1-efd0-48db-a751-fb34d034da5f
+  tls: true
+  servername: c882303c.fortitude.ccwu.cc
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c882303c.fortitude.ccwu.cc
+- cipher: aes-256-gcm
+  name: NMW-147-🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.209
+  type: ss
+- name: RP-006-🇺🇸 美国3|@ripaojiedian
+  server: 172.235.32.253
+  port: 443
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-009-🇺🇸 美国|@ripaojiedian
+  server: 172.235.51.71
+  port: 443
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: RP-010-🇺🇸 美国2|@ripaojiedian
+  server: 172.236.241.130
+  port: 443
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: ZH-020-PH - zhuhai.uk
+  type: socks5
+  server: 103.18.230.166
+  port: 42000
+  username: um3v8zkl
+  password: jpmqsctc
+- name: PW-016-丹麦+V2CROSS.COM
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: NMW-142-🇸🇬[www.v2nodes.com] ss-SG-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+- name: RP-002-🇺🇸 美国1|@ripaojiedian
+  server: 172.233.129.172
+  port: 443
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: ZH-005-FR - zhuhai.uk
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: NMW-209-🇺🇸 美国 | USA 13
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: PW-003-美国 V2CROSS.COM
+  type: vmess
+  server: 173.232.182.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: ZH-019-CA - zhuhai.uk 04
+  type: vless
+  server: cloudflare-ech.com
+  port: 443
+  uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+  tls: true
+  servername: career-dish-diamond-campbell.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /203a4e795975a9ea
+    headers:
+      Host: career-dish-diamond-campbell.trycloudflare.com
+- name: ZH-028-SG - zhuhai.uk
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+- name: PW-000-美国+
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ZH-007-CA - zhuhai.uk 02
+  type: vmess
+  server: 178.93.212.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ZH-015-FR - zhuhai.uk 03
+  type: http
+  server: 82.66.235.221
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 82.66.235.221
+  skip-cert-verify: true
+- name: ZH-004-CA - zhuhai.uk
+  type: vless
+  server: www.visa.com.hk
+  port: 443
+  uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+  tls: true
+  servername: career-dish-diamond-campbell.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /203a4e795975a9ea
+    headers:
+      Host: career-dish-diamond-campbell.trycloudflare.com
+- name: PW-014-美国+联合航空通信网络(北部通用)
+  type: ss
+  server: 76.9.109.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ZH-025-JP - zhuhai.uk 02
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- cipher: aes-256-gcm
+  name: 'NMW-035-🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.190
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-184-🇩🇪 德国 | DEU 6
+  port: 11371
+  server: 82.153.62.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.72
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-202-🇺🇸 美国 | USA 5
+  port: 1270
+  server: 40.27.216.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: NMW-171-🇪🇪EE_1|2.2MB/s
+  network: grpc
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: 443
+  server: 31.77.138.59
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: NMW-173-🇨🇦 加拿大 | CAN
+  port: 1270
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-012-NL - zhuhai.uk 04
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 84.17.47.123
+  skip-cert-verify: true
+- name: ZH-000-DE - zhuhai.uk
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 158.173.154.1
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: NMW-063-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+- name: PW-002-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: PW-001-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 'NMW-036-🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.108
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-185-🇩🇪 德国 | DEU 7
+  port: 11371
+  server: 82.153.62.114
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: PW-005-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: ZH-024-JP - zhuhai.uk
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: ZH-018-CA - zhuhai.uk 03
+  type: vmess
+  server: 178.93.212.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: ZH-009-DE - zhuhai.uk 02
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: PW-007-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: PW-004-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-199-🇸🇪 瑞典 | SWE 2
+  port: 11371
+  server: 151.247.88.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-013-US - zhuhai.uk 02
+  type: http
+  server: 3.224.225.34
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 'NMW-186-🇩🇪 德国 | DEU #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.81
+  type: ss
+- name: ZH-006-NL - zhuhai.uk 02
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 84.17.47.148
+  skip-cert-verify: true
+- name: PW-011-希腊 V2CROSS.COM
+  type: vmess
+  server: 185.155.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: PW-012-英国+V2CROSS.COM
+  type: vless
+  server: 82.153.233.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: ZH-010-NL - zhuhai.uk 03
+  type: http
+  server: 84.17.47.147
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: ZH-001-SE - zhuhai.uk
+  type: ss
+  server: 151.247.88.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 'NMW-090-🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+- name: ZH-014-US - zhuhai.uk 03
+  type: http
+  server: 24.225.10.211
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: ZH-016-IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: 'NMW-198-🇸🇪 瑞典 | SWE #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.27
+  type: ss
+- name: ZH-002-NL - zhuhai.uk
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: ZH-008-FR - zhuhai.uk 02
+  type: http
+  server: 80.15.99.54
+  port: 8090
+  tls: true
+  skip-cert-verify: true
+- name: ZH-029-SG - zhuhai.uk 02
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: RP-003-🇹🇼 台湾3|@ripaojiedian
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 'NMW-163-🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- cipher: aes-256-gcm
+  name: 'NMW-174-🇨🇦 加拿大 | CAN #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.45
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-175-🇨🇦 加拿大 | CAN 3
+  port: 11371
+  server: 178.93.212.114
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: PW-009-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.169.132.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-089-🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+- cipher: aes-256-gcm
+  name: NMW-046-🇪🇸[www.v2nodes.com] ss-ES-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-092-🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+- name: PW-008-西班牙+V2CROSS.COM
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 'NMW-094-🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.54
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-037-🏳[www.v2nodes.com] ss- #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.171
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-040-🇩🇪[www.v2nodes.com] ss-DE-1625... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.117
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-187-🇩🇪 德国 | DEU 9
+  port: 1270
+  server: 64.204.147.206
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: NMW-183-🇩🇪 德国 | DEU 3
+  port: 11371
+  server: 151.242.31.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-031-DE - zhuhai.uk 01
+  type: vless
+  server: api2.safebridge.ir
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  udp: true
+  network: ws
+  tls: true
+  servername: uk.safebridge.ir
+  client-fingerprint: random
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
+- name: ZH-027-KR - zhuhai.uk 02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- cipher: aes-256-gcm
+  name: 'NMW-045-🏳[www.v2nodes.com] ss- #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.45
+  type: ss
+- cipher: aes-256-gcm
+  name: NMW-033-🇩🇪[www.v2nodes.com] ss-DE-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.153
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-189-🇩🇪 德国 | DEU 11
+  port: 11371
+  server: 64.204.147.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: NMW-088-🇮🇹IT_1|1022KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+proxy-groups:
+- name: AUTO
+  type: url-test
+  proxies:
+  - PW-010-广东省广州市+腾讯云
+  - NMW-166-🇰🇷[www.v2nodes.com] trojan-KR-...
+  - RP-012-🇭🇰 香港|@ripaojiedian
+  - ZH-022-HK - zhuhai.uk
+  - RP-007-🇹🇼 台湾1|@ripaojiedian
+  - RP-005-🇯🇵 日本4|@ripaojiedian
+  - RP-004-🇹🇼 台湾|@ripaojiedian
+  - RP-001-🇹🇼 台湾2|@ripaojiedian
+  - NMW-165-🇭🇰[www.v2nodes.com] trojan-HK-...
+  - RP-013-🇯🇵 日本5|@ripaojiedian
+  - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-008-🇯🇵 日本1|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - ZH-026-KR - zhuhai.uk
+  - ZH-003-US - zhuhai.uk
+  - ZH-023-HK - zhuhai.uk 02
+  - ZH-017-TH - zhuhai.uk
+  - NMW-192-🇬🇧 英国 | GBR 3
+  - ZH-021-US - zhuhai.uk 04
+  - NMW-147-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - RP-009-🇺🇸 美国|@ripaojiedian
+  - RP-010-🇺🇸 美国2|@ripaojiedian
+  - ZH-020-PH - zhuhai.uk
+  - PW-016-丹麦+V2CROSS.COM
+  - NMW-142-🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - RP-002-🇺🇸 美国1|@ripaojiedian
+  - ZH-005-FR - zhuhai.uk
+  - NMW-209-🇺🇸 美国 | USA 13
+  - PW-003-美国 V2CROSS.COM
+  - ZH-019-CA - zhuhai.uk 04
+  - ZH-028-SG - zhuhai.uk
+  - PW-000-美国+
+  - ZH-007-CA - zhuhai.uk 02
+  - ZH-015-FR - zhuhai.uk 03
+  - ZH-004-CA - zhuhai.uk
+  - PW-014-美国+联合航空通信网络(北部通用)
+  - ZH-025-JP - zhuhai.uk 02
+  - 'NMW-035-🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  - NMW-184-🇩🇪 德国 | DEU 6
+  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - NMW-202-🇺🇸 美国 | USA 5
+  - NMW-171-🇪🇪EE_1|2.2MB/s
+  - NMW-173-🇨🇦 加拿大 | CAN
+  - ZH-012-NL - zhuhai.uk 04
+  - ZH-000-DE - zhuhai.uk
+  - NMW-063-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-乌克兰 V2CROSS.COM
+  - PW-001-乌克兰 V2CROSS.COM
+  - 'NMW-036-🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  - NMW-185-🇩🇪 德国 | DEU 7
+  - PW-005-乌克兰 V2CROSS.COM
+  - ZH-024-JP - zhuhai.uk
+  - ZH-018-CA - zhuhai.uk 03
+  - ZH-009-DE - zhuhai.uk 02
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-004-乌克兰 V2CROSS.COM
+  - NMW-199-🇸🇪 瑞典 | SWE 2
+  - ZH-013-US - zhuhai.uk 02
+  - 'NMW-186-🇩🇪 德国 | DEU #8'
+  - ZH-006-NL - zhuhai.uk 02
+  - PW-011-希腊 V2CROSS.COM
+  - PW-012-英国+V2CROSS.COM
+  - ZH-010-NL - zhuhai.uk 03
+  - ZH-001-SE - zhuhai.uk
+  - 'NMW-090-🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - ZH-014-US - zhuhai.uk 03
+  - ZH-016-IL - zhuhai.uk
+  - 'NMW-198-🇸🇪 瑞典 | SWE #1'
+  - ZH-002-NL - zhuhai.uk
+  - ZH-008-FR - zhuhai.uk 02
+  - ZH-029-SG - zhuhai.uk 02
+  - RP-003-🇹🇼 台湾3|@ripaojiedian
+  - 'NMW-163-🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - 'NMW-174-🇨🇦 加拿大 | CAN #2'
+  - NMW-175-🇨🇦 加拿大 | CAN 3
+  - PW-009-乌克兰 V2CROSS.COM
+  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #5'
+  - 'NMW-089-🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - NMW-046-🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - 'NMW-092-🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  - PW-008-西班牙+V2CROSS.COM
+  - 'NMW-094-🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  - 'NMW-037-🏳[www.v2nodes.com] ss- #4'
+  - 'NMW-040-🇩🇪[www.v2nodes.com] ss-DE-1625... #2'
+  - NMW-187-🇩🇪 德国 | DEU 9
+  - NMW-183-🇩🇪 德国 | DEU 3
+  - ZH-031-DE - zhuhai.uk 01
+  - ZH-027-KR - zhuhai.uk 02
+  - 'NMW-045-🏳[www.v2nodes.com] ss- #6'
+  - NMW-033-🇩🇪[www.v2nodes.com] ss-DE-1626...
+  - NMW-189-🇩🇪 德国 | DEU 11
+  - NMW-088-🇮🇹IT_1|1022KB/s
+  url: https://www.gstatic.com/generate_204
+  interval: 600
+  tolerance: 80
+  lazy: true
+- name: SMART
+  type: select
+  proxies:
+  - AUTO
+  - PW-010-广东省广州市+腾讯云
+  - NMW-166-🇰🇷[www.v2nodes.com] trojan-KR-...
+  - RP-012-🇭🇰 香港|@ripaojiedian
+  - ZH-022-HK - zhuhai.uk
+  - RP-007-🇹🇼 台湾1|@ripaojiedian
+  - RP-005-🇯🇵 日本4|@ripaojiedian
+  - RP-004-🇹🇼 台湾|@ripaojiedian
+  - RP-001-🇹🇼 台湾2|@ripaojiedian
+  - NMW-165-🇭🇰[www.v2nodes.com] trojan-HK-...
+  - RP-013-🇯🇵 日本5|@ripaojiedian
+  - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-008-🇯🇵 日本1|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - ZH-026-KR - zhuhai.uk
+  - ZH-003-US - zhuhai.uk
+  - ZH-023-HK - zhuhai.uk 02
+  - ZH-017-TH - zhuhai.uk
+  - NMW-192-🇬🇧 英国 | GBR 3
+  - ZH-021-US - zhuhai.uk 04
+  - NMW-147-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - RP-009-🇺🇸 美国|@ripaojiedian
+  - RP-010-🇺🇸 美国2|@ripaojiedian
+  - ZH-020-PH - zhuhai.uk
+  - PW-016-丹麦+V2CROSS.COM
+  - NMW-142-🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - RP-002-🇺🇸 美国1|@ripaojiedian
+  - ZH-005-FR - zhuhai.uk
+  - NMW-209-🇺🇸 美国 | USA 13
+  - PW-003-美国 V2CROSS.COM
+  - ZH-019-CA - zhuhai.uk 04
+  - ZH-028-SG - zhuhai.uk
+  - PW-000-美国+
+  - ZH-007-CA - zhuhai.uk 02
+  - ZH-015-FR - zhuhai.uk 03
+  - ZH-004-CA - zhuhai.uk
+  - PW-014-美国+联合航空通信网络(北部通用)
+  - ZH-025-JP - zhuhai.uk 02
+  - 'NMW-035-🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  - NMW-184-🇩🇪 德国 | DEU 6
+  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - NMW-202-🇺🇸 美国 | USA 5
+  - NMW-171-🇪🇪EE_1|2.2MB/s
+  - NMW-173-🇨🇦 加拿大 | CAN
+  - ZH-012-NL - zhuhai.uk 04
+  - ZH-000-DE - zhuhai.uk
+  - NMW-063-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-乌克兰 V2CROSS.COM
+  - PW-001-乌克兰 V2CROSS.COM
+  - 'NMW-036-🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  - NMW-185-🇩🇪 德国 | DEU 7
+  - PW-005-乌克兰 V2CROSS.COM
+  - ZH-024-JP - zhuhai.uk
+  - ZH-018-CA - zhuhai.uk 03
+  - ZH-009-DE - zhuhai.uk 02
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-004-乌克兰 V2CROSS.COM
+  - NMW-199-🇸🇪 瑞典 | SWE 2
+  - ZH-013-US - zhuhai.uk 02
+  - 'NMW-186-🇩🇪 德国 | DEU #8'
+  - ZH-006-NL - zhuhai.uk 02
+  - PW-011-希腊 V2CROSS.COM
+  - PW-012-英国+V2CROSS.COM
+  - ZH-010-NL - zhuhai.uk 03
+  - ZH-001-SE - zhuhai.uk
+  - 'NMW-090-🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - ZH-014-US - zhuhai.uk 03
+  - ZH-016-IL - zhuhai.uk
+  - 'NMW-198-🇸🇪 瑞典 | SWE #1'
+  - ZH-002-NL - zhuhai.uk
+  - ZH-008-FR - zhuhai.uk 02
+  - ZH-029-SG - zhuhai.uk 02
+  - RP-003-🇹🇼 台湾3|@ripaojiedian
+  - 'NMW-163-🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - 'NMW-174-🇨🇦 加拿大 | CAN #2'
+  - NMW-175-🇨🇦 加拿大 | CAN 3
+  - PW-009-乌克兰 V2CROSS.COM
+  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #5'
+  - 'NMW-089-🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - NMW-046-🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - 'NMW-092-🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  - PW-008-西班牙+V2CROSS.COM
+  - 'NMW-094-🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  - 'NMW-037-🏳[www.v2nodes.com] ss- #4'
+  - 'NMW-040-🇩🇪[www.v2nodes.com] ss-DE-1625... #2'
+  - NMW-187-🇩🇪 德国 | DEU 9
+  - NMW-183-🇩🇪 德国 | DEU 3
+  - ZH-031-DE - zhuhai.uk 01
+  - ZH-027-KR - zhuhai.uk 02
+  - 'NMW-045-🏳[www.v2nodes.com] ss- #6'
+  - NMW-033-🇩🇪[www.v2nodes.com] ss-DE-1626...
+  - NMW-189-🇩🇪 德国 | DEU 11
+  - NMW-088-🇮🇹IT_1|1022KB/s
+  - DIRECT
+- name: GLOBAL_SELECT
+  type: select
+  proxies:
+  - PW-010-广东省广州市+腾讯云
+  - NMW-166-🇰🇷[www.v2nodes.com] trojan-KR-...
+  - RP-012-🇭🇰 香港|@ripaojiedian
+  - ZH-022-HK - zhuhai.uk
+  - RP-007-🇹🇼 台湾1|@ripaojiedian
+  - RP-005-🇯🇵 日本4|@ripaojiedian
+  - RP-004-🇹🇼 台湾|@ripaojiedian
+  - RP-001-🇹🇼 台湾2|@ripaojiedian
+  - NMW-165-🇭🇰[www.v2nodes.com] trojan-HK-...
+  - RP-013-🇯🇵 日本5|@ripaojiedian
+  - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-008-🇯🇵 日本1|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - ZH-026-KR - zhuhai.uk
+  - ZH-003-US - zhuhai.uk
+  - ZH-023-HK - zhuhai.uk 02
+  - ZH-017-TH - zhuhai.uk
+  - NMW-192-🇬🇧 英国 | GBR 3
+  - ZH-021-US - zhuhai.uk 04
+  - NMW-147-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - RP-009-🇺🇸 美国|@ripaojiedian
+  - RP-010-🇺🇸 美国2|@ripaojiedian
+  - ZH-020-PH - zhuhai.uk
+  - PW-016-丹麦+V2CROSS.COM
+  - NMW-142-🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - RP-002-🇺🇸 美国1|@ripaojiedian
+  - ZH-005-FR - zhuhai.uk
+  - NMW-209-🇺🇸 美国 | USA 13
+  - PW-003-美国 V2CROSS.COM
+  - ZH-019-CA - zhuhai.uk 04
+  - ZH-028-SG - zhuhai.uk
+  - PW-000-美国+
+  - ZH-007-CA - zhuhai.uk 02
+  - ZH-015-FR - zhuhai.uk 03
+  - ZH-004-CA - zhuhai.uk
+  - PW-014-美国+联合航空通信网络(北部通用)
+  - ZH-025-JP - zhuhai.uk 02
+  - 'NMW-035-🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
+  - NMW-184-🇩🇪 德国 | DEU 6
+  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - NMW-202-🇺🇸 美国 | USA 5
+  - NMW-171-🇪🇪EE_1|2.2MB/s
+  - NMW-173-🇨🇦 加拿大 | CAN
+  - ZH-012-NL - zhuhai.uk 04
+  - ZH-000-DE - zhuhai.uk
+  - NMW-063-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-乌克兰 V2CROSS.COM
+  - PW-001-乌克兰 V2CROSS.COM
+  - 'NMW-036-🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  - NMW-185-🇩🇪 德国 | DEU 7
+  - PW-005-乌克兰 V2CROSS.COM
+  - ZH-024-JP - zhuhai.uk
+  - ZH-018-CA - zhuhai.uk 03
+  - ZH-009-DE - zhuhai.uk 02
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-004-乌克兰 V2CROSS.COM
+  - NMW-199-🇸🇪 瑞典 | SWE 2
+  - ZH-013-US - zhuhai.uk 02
+  - 'NMW-186-🇩🇪 德国 | DEU #8'
+  - ZH-006-NL - zhuhai.uk 02
+  - PW-011-希腊 V2CROSS.COM
+  - PW-012-英国+V2CROSS.COM
+  - ZH-010-NL - zhuhai.uk 03
+  - ZH-001-SE - zhuhai.uk
+  - 'NMW-090-🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - ZH-014-US - zhuhai.uk 03
+  - ZH-016-IL - zhuhai.uk
+  - 'NMW-198-🇸🇪 瑞典 | SWE #1'
+  - ZH-002-NL - zhuhai.uk
+  - ZH-008-FR - zhuhai.uk 02
+  - ZH-029-SG - zhuhai.uk 02
+  - RP-003-🇹🇼 台湾3|@ripaojiedian
+  - 'NMW-163-🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - 'NMW-174-🇨🇦 加拿大 | CAN #2'
+  - NMW-175-🇨🇦 加拿大 | CAN 3
+  - PW-009-乌克兰 V2CROSS.COM
+  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #5'
+  - 'NMW-089-🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  - NMW-046-🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - 'NMW-092-🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
+  - PW-008-西班牙+V2CROSS.COM
+  - 'NMW-094-🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  - 'NMW-037-🏳[www.v2nodes.com] ss- #4'
+  - 'NMW-040-🇩🇪[www.v2nodes.com] ss-DE-1625... #2'
+  - NMW-187-🇩🇪 德国 | DEU 9
+  - NMW-183-🇩🇪 德国 | DEU 3
+  - ZH-031-DE - zhuhai.uk 01
+  - ZH-027-KR - zhuhai.uk 02
+  - 'NMW-045-🏳[www.v2nodes.com] ss- #6'
+  - NMW-033-🇩🇪[www.v2nodes.com] ss-DE-1626...
+  - NMW-189-🇩🇪 德国 | DEU 11
+  - NMW-088-🇮🇹IT_1|1022KB/s
+  - DIRECT
+rules:
+- DOMAIN,localhost,DIRECT
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- MATCH,GLOBAL_SELECT
