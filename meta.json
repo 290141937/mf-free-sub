@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-20T21:35:49Z",
-  "unique_nodes": 278,
-  "tcp_alive": 266,
+  "updated_at": "2026-12-21T05:38:40Z",
+  "unique_nodes": 334,
+  "tcp_alive": 320,
   "exported_nodes": 100,
   "sources": {
-    "ZH": 37,
+    "ZH": 31,
     "RP": 20,
     "RS": 0,
-    "PW": 17,
-    "NMW": 204
+    "PW": 15,
+    "NMW": 268
   },
-  "probe_seconds": 5.0
+  "probe_seconds": 6.0
 }

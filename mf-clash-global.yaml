@@ -29,43 +29,128 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- name: PW-012-罗马尼亚+V2CROSS.COM
-  type: vless
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: PW-012-丹麦 V2CROSS.COM
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   skip-cert-verify: true
   tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: ZH-018-GB - zhuhai.uk
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-269-🇺🇸 美国 | USA 2
+  port: 11371
+  server: 45.43.192.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: NMW-218-🇺🇸US_7|2.0MB/s
+  network: tcp
+  port: 11371
+  server: 176.126.194.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NMW-217-🇺🇸US_6|1.7MB/s
+  network: tcp
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NMW-219-🇺🇸US_8|1.1MB/s
+  network: tcp
+  port: 11371
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NMW-216-🇺🇸US_5|1.2MB/s
+  network: tcp
+  port: 11371
+  server: 176.126.194.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: NMW-245-🇳🇱NL_7|1.3MB/s
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.97.0
+  skip-cert-verify: false
+  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.31 (KHTML, like Gecko) Chrome/26.0.1410.64 Safari/537.31
+    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
+- name: ZH-022-US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: NMW-228-🇺🇸US_10|1.1MB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
+  port: 443
+  server: 185.18.250.252
+  skip-cert-verify: false
+  sni: unnes.ac.id.r3xxe.eu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /au-mt
+- name: ZH-025-HK - zhuhai.uk
   type: vless
-  server: 176.126.194.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  server: 104.26.1.117
+  port: 443
+  uuid: bdde0eb9-62c6-4d30-ac96-ab10d8eb7939
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ZH-012-US - zhuhai.uk 06
-  type: http
-  server: 138.199.35.217
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: ZH-023-US - zhuhai.uk 11
-  type: http
-  server: 138.199.35.204
-  port: 9002
-  tls: true
-  skip-cert-verify: true
+  servername: erupencompanypdr.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ISoOMY675XVPxHG4
+    headers:
+      Host: erupencompanypdr.pages.dev
 - name: RP-010-🇺🇸 美国2|@ripaojiedian
   server: 172.236.241.130
   port: 443
@@ -86,26 +171,18 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: RP-006-🇺🇸 美国3|@ripaojiedian
-  server: 172.235.32.253
-  port: 443
+- name: PW-004-美国+CloudFlare节点
   type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  tls: true
-  tfo: false
+  server: 172.66.170.172
+  port: 80
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+  udp: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  servername: itunes.apple.com
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /id-amz
     headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
+      Host: e33xr.qzz.io
 - name: RP-009-🇺🇸 美国|@ripaojiedian
   server: 172.235.51.71
   port: 443
@@ -126,38 +203,63 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: ZH-010-US - zhuhai.uk 04
+- name: ZH-003-US - zhuhai.uk 02
   type: http
-  server: 137.175.22.29
-  port: 443
+  server: 138.199.35.205
+  port: 9002
   tls: true
+  sni: 138.199.35.205
   skip-cert-verify: true
-- name: ZH-016-US - zhuhai.uk 08
-  type: http
-  server: 137.175.22.52
+- name: RP-006-🇺🇸 美国3|@ripaojiedian
+  server: 172.235.32.253
   port: 443
-  tls: true
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: 'NMW-064-🇬🇧 英国 | GBR #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.9
-  type: ss
-  udp: true
-- name: PW-006-罗马尼亚+V2CROSS.COM
   type: vless
-  server: 176.126.194.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
   udp: true
+- name: ZH-023-US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  tls: true
+  sni: 138.199.35.206
+  skip-cert-verify: true
+- name: ZH-011-US - zhuhai.uk 04
+  type: http
+  server: 137.175.22.89
+  port: 443
+  tls: true
+  sni: 137.175.22.89
+  skip-cert-verify: true
+- name: ZH-021-US - zhuhai.uk 07
+  type: http
+  server: 137.175.22.85
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: NMW-277-🇺🇸 美国 | USA 16
+  port: 1270
+  server: 172.252.128.26
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: RP-002-🇺🇸 美国1|@ripaojiedian
   server: 172.233.129.172
   port: 443
@@ -178,70 +280,16 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: PW-004-美国 V2CROSS.COM
+- cipher: aes-256-gcm
+  name: NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- name: PW-002-美国 V2CROSS.COM
   type: vmess
-  server: 173.232.182.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: xmfhlpy.com
-- name: ZH-020-US - zhuhai.uk 10
-  type: vless
-  server: 173.232.182.160
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alterId: 0
-  cipher: auto
-  name: NMW-170-🇺🇸 美国 | USA 2
-  port: 11371
-  server: 173.232.182.141
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: NMW-171-🇺🇸US_5|1.4MB/s
+  server: 173.232.182.161
   port: 1270
-  server: 173.232.182.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: NMW-168-🇺🇸US_3|1.1MB/s
-  port: 11371
-  server: 173.232.182.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: PW-015-美国 V2CROSS.COM
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -249,9 +297,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   servername: xmfhlpy.com
-- name: PW-007-美国+V2CROSS.COM
+- name: PW-003-美国+V2CROSS.COM
   type: vless
-  server: 173.232.182.61
+  server: 173.232.182.151
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -264,7 +312,17 @@ proxies:
   flow: xtls-rprx-vision
 - alterId: 0
   cipher: auto
-  name: NMW-209-🇺🇸 美国 | USA 7
+  name: NMW-196-🇺🇸 美国 | USA 12
+  port: 1270
+  server: 173.232.182.116
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: NMW-233-🇺🇸US_12|1.5MB/s
   port: 1270
   server: 173.232.182.98
   servername: xmfhlpy.com
@@ -275,31 +333,32 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: NMW-208-🇺🇸 美国 | USA 6
+  name: NMW-243-🇺🇸US_19|3.0MB/s
   port: 11371
-  server: 173.232.182.96
+  server: 173.232.182.33
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ZH-002-US - zhuhai.uk
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+- name: PW-011-美国 V2CROSS.COM
+  type: vmess
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: NMW-173-🇺🇸US_9|1.1MB/s
+  name: NMW-278-🇺🇸 美国 | USA 17
   port: 1270
-  server: 173.232.182.143
+  server: 173.232.182.80
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -307,17 +366,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: NMW-172-🇺🇸US_8|1.1MB/s
+  name: NMW-268-🇺🇸 美国 | USA
   port: 11371
-  server: 173.232.182.132
+  server: 173.232.182.114
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: xmfhlpy.com
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: PW-003-美国 V2CROSS.COM
+- name: PW-015-美国 V2CROSS.COM
   type: vmess
   server: 173.232.182.168
   port: 11371
@@ -328,24 +385,248 @@ proxies:
   skip-cert-verify: true
   tls: true
   servername: xmfhlpy.com
-- name: 'NMW-157-🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
+- name: PW-010-美国 V2CROSS.COM
+  type: vmess
+  server: 173.232.182.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
   skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-274-🇺🇸 美国 | USA 10
+  port: 1270
+  server: 173.232.182.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: PW-000-美国 V2CROSS.COM
+  type: vmess
+  server: 173.232.182.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-230-🇺🇸US_11|1.4MB/s
+  port: 1270
+  server: 173.232.182.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-017-US - zhuhai.uk 06
+  type: vmess
+  server: 173.232.182.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-272-🇺🇸 美国 | USA 6
+  port: 1270
+  server: 158.173.6.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: NMW-271-🇺🇸 美国 | USA 5
+  port: 1270
+  server: 158.173.6.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: NMW-164-🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.81
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-276-🇺🇸 美国 | USA 15
+  port: 11371
+  server: 76.9.109.78
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 'NMW-273-🇺🇸 美国 | USA #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
+- name: PW-008-美国+联合航空通信网络(北部通用)
+  type: vless
+  server: 76.9.109.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- alterId: 0
+  cipher: auto
+  name: NMW-270-🇺🇸 美国 | USA 4
+  port: 11371
+  server: 76.9.109.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ZH-015-US - zhuhai.uk 05
+  type: http
+  server: 38.28.193.188
+  port: 443
+  tls: true
+  sni: 38.28.193.188
+  skip-cert-verify: true
+- name: PW-013-伊朗+V2CROSS.COM
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ZH-000-US - zhuhai.uk
+  type: vmess
+  server: US032012.westmgreen.com
+  port: 443
+  uuid: 9896fdbb-a75b-4c76-9e2e-4b879f06cc44
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: US032012.westmgreen.com
+  network: ws
   ws-opts:
+    path: /wes
     headers:
-      Host: jiangjc.pages.dev
-    path: /
+      Host: US032012.westmgreen.com
+- cipher: aes-256-gcm
+  name: 'NMW-275-🇺🇸 美国 | USA #11'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-180-🇨🇦 加拿大 | CAN #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.144
+  type: ss
+  udp: true
+- name: PW-007-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- name: PW-009-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: NMW-021-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-177-🇨🇦 加拿大3|@ripaojiedian
+  port: 1270
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 'NMW-022-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.27
+  type: ss
+- cipher: aes-256-gcm
+  name: NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.18
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-176-🇨🇦 加拿大2|@ripaojiedian
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'NMW-283-🇨🇦 加拿大 | CAN #8'
+  network: raw
+  port: 11371
+  server: 178.93.212.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: NMW-167-🇺🇸US_1|1.2MB/s
+  name: NMW-224-🇨🇦CA_1|1021KB/s
   network: tcp
   port: 1270
-  server: 173.232.182.116
+  server: 178.93.212.89
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -353,291 +634,144 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: PW-010-丹麦+V2CROSS.COM
-  type: ss
-  server: 158.173.6.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: NMW-206-🇺🇸 美国 | USA 4
-  port: 1270
-  server: 139.64.165.128
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: NMW-207-🇺🇸 美国 | USA 5
-  port: 1270
-  server: 76.9.109.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 'NMW-149-🏳[www.v2nodes.com] ss- #27'
+  name: NMW-231-🇨🇦CA_2|1.4MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 76.9.109.81
-  type: ss
-- name: ZH-011-US - zhuhai.uk 05
-  type: vless
-  server: 173.232.182.151
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: ZH-006-US - zhuhai.uk 02
-  type: vless
-  server: 76.9.109.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: PW-018-美国 联合航空通信网络(北部通用)
-  type: vmess
-  server: 76.9.109.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 'NMW-203-🇲🇽 墨西哥 | MEX #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.18
+  server: 178.93.212.126
   type: ss
   udp: true
-- name: ZH-007-US - zhuhai.uk 03
-  type: http
-  server: 20.42.108.114
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: ZH-015-US - zhuhai.uk 07
-  type: vmess
-  server: 76.9.109.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: NMW-210-🇺🇸 美国 | USA 8
-  port: 1270
-  server: 76.9.109.44
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: NMW-150-🇺🇸[www.v2nodes.com] ss-US-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-- name: PW-008-乌克兰 V2CROSS.COM
-  type: vmess
-  server: 178.93.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: xmfhlpy.com
-- cipher: aes-256-gcm
-  name: 'NMW-019-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  name: 'NMW-023-🇨🇦 加拿大 | CAN #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.99
   type: ss
+- alterId: 0
+  cipher: auto
+  name: NMW-195-🇺🇸 美国 | USA 8
+  port: 1270
+  server: 185.155.103.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: PW-005-乌克兰 V2CROSS.COM
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  skip-cert-verify: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: NMW-249-🇨🇦 加拿大 | CAN 8
+  port: 11371
+  server: 178.93.212.177
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 'NMW-179-🇨🇦 加拿大 | CAN #1'
+  name: 'NMW-026-🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.144
+  server: 178.93.212.72
   type: ss
 - alterId: 0
   cipher: auto
-  name: NMW-180-🇨🇦 加拿大 | CAN 2
-  port: 11371
-  server: 178.93.212.168
+  name: NMW-248-🇨🇦 加拿大 | CAN 7
+  port: 1270
+  server: 178.93.212.161
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: PW-009-乌克兰+V2CROSS.COM
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: PW-019-乌克兰+V2CROSS.COM
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ZH-001-CA - zhuhai.uk
-  type: vmess
-  server: 178.93.212.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: PW-011-乌克兰 V2CROSS.COM
-  type: vmess
-  server: 178.93.212.231
+  name: NMW-240-🇨🇦CA_3|2.0MB/s
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  skip-cert-verify: true
-  tls: true
+  server: 178.93.212.78
   servername: xmfhlpy.com
-- name: PW-014-乌克兰 V2CROSS.COM
+  tls: true
   type: vmess
-  server: 178.93.212.177
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
   udp: true
-  skip-cert-verify: true
-  tls: true
-  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: NMW-018-🇨🇦[www.v2nodes.com] ss-CA-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  name: 'NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.162
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-153-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  name: 'NMW-168-🇺🇸[www.v2nodes.com] ss-US-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 40.27.216.72
   type: ss
 - cipher: aes-256-gcm
-  name: NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1626...
+  name: 'NMW-167-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.108
+  server: 40.27.216.81
   type: ss
-- name: ZH-017-US - zhuhai.uk 09
-  type: vless
-  server: 40.27.216.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+- alterId: 0
+  cipher: auto
+  name: 'NMW-225-🇺🇸 美国 | USA #18'
+  network: tcp
+  port: 1270
+  server: 40.27.216.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - cipher: aes-256-gcm
-  name: 'NMW-022-🏳[www.v2nodes.com] ss- #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.72
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-021-🏳[www.v2nodes.com] ss- #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.117
-  type: ss
-- cipher: aes-256-gcm
-  name: NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1538...
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- cipher: aes-256-gcm
-  name: NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1559...
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-151-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  name: 'NMW-166-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 40.27.216.54
   type: ss
-- client-fingerprint: chrome
-  name: NMW-165-🇩🇪DE_4|2.1MB/s
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: PW-001-美国+
-  type: ss
-  server: 40.27.216.18
-  port: 19999
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 'NMW-165-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: RP-018-🇯🇵 日本6|@ripaojiedian
-  server: 82.47.148.33
-  port: 11371
+  port: 19999
+  server: 40.27.216.63
+  type: ss
+- cipher: aes-256-gcm
+  name: NMW-028-🇨🇦[www.v2nodes.com] ss-CA-1538...
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- name: ZH-010-US - zhuhai.uk 03
+  type: http
+  server: 209.148.53.153
+  port: 8090
+  tls: true
+  sni: 209.148.53.153
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: NMW-253-🇨🇴 哥伦比亚 | COL
+  port: 1270
+  server: 78.105.114.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: RP-005-🇯🇵 日本4|@ripaojiedian
   server: 172.105.197.24
   port: 443
@@ -678,17 +812,17 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: RP-000-🇯🇵 日本3|@ripaojiedian
-  server: 139.162.91.182
+- name: RP-011-🇯🇵 日本2|@ripaojiedian
+  server: 139.162.91.137
   port: 443
   type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   tls: true
   tfo: false
   skip-cert-verify: true
   reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -709,26 +843,6 @@ proxies:
   reality-opts:
     public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
     short-id: 04bc2d25
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: RP-011-🇯🇵 日本2|@ripaojiedian
-  server: 139.162.91.137
-  port: 443
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -759,297 +873,249 @@ proxies:
     v2ray-http-upgrade: false
   udp: true
 - cipher: aes-256-gcm
-  name: 'NMW-099-🏳[www.v2nodes.com] ss- #17'
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-100-🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  password: '123456'
-  port: 5555
-  server: 8.216.16.102
-  type: ss
-- name: ZH-028-JP - zhuhai.uk 02
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- cipher: aes-256-gcm
-  name: 'NMW-110-🏳[www.v2nodes.com] ss- #20'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-107-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-104-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-106-🏳[www.v2nodes.com] ss- #18'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-112-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  name: 'NMW-125-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
   password: '123456'
   port: 5555
   server: 8.216.6.223
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-114-🏳[www.v2nodes.com] ss- #21'
+  name: 'NMW-124-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
   password: '123456'
   port: 5555
-  server: 8.216.9.217
+  server: 8.211.130.59
   type: ss
 - cipher: aes-256-gcm
-  name: NMW-098-🇯🇵[www.v2nodes.com] ss-JP-1625...
+  name: 'NMW-123-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+- cipher: aes-256-gcm
+  name: NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
   port: 5555
   server: 8.211.174.60
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-105-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-108-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-113-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-119-🏳[www.v2nodes.com] ss- #23'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-117-🏳[www.v2nodes.com] ss- #22'
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-109-🏳[www.v2nodes.com] ss- #19'
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-115-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-103-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: 'NMW-101-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: 'NMW-114-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   password: '123456'
   port: 5555
   server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-102-🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  name: 'NMW-129-🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-119-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '123456'
   port: 5555
-  server: 8.216.18.167
+  server: 8.216.18.189
   type: ss
-- name: ZH-027-JP - zhuhai.uk
-  type: socks5
-  server: 101.36.104.46
-  port: 10808
 - cipher: aes-256-gcm
-  name: 'NMW-069-🏳[www.v2nodes.com] ss- #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.7.16.66
+  name: 'NMW-130-🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 'NMW-072-🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
-  password: n87cM0Lv7Y3T
+- cipher: aes-256-gcm
+  name: 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-128-🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-131-🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-127-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-113-🏳[www.v2nodes.com] ss- #3'
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- name: RP-000-🇯🇵 日本3|@ripaojiedian
+  server: 139.162.91.182
   port: 443
-  server: 66.163.117.245
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- cipher: aes-256-gcm
+  name: 'NMW-117-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: NMW-066-🇬🇧[www.v2nodes.com] ss-GB-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.13
+  name: 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
+  name: 'NMW-126-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-070-🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.64
+  name: 'NMW-122-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
   type: ss
 - cipher: aes-256-gcm
-  name: NMW-075-🇬🇧[www.v2nodes.com] ss-GB-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
+  name: 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
-  name: 'NMW-068-🏳[www.v2nodes.com] ss- #9'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.149
+  name: 'NMW-121-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- cipher: aes-256-gcm
+  name: 'NMW-133-🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
   type: ss
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - PW-012-罗马尼亚+V2CROSS.COM
-  - ZH-018-GB - zhuhai.uk
-  - ZH-012-US - zhuhai.uk 06
-  - ZH-023-US - zhuhai.uk 11
+  - PW-012-丹麦 V2CROSS.COM
+  - NMW-269-🇺🇸 美国 | USA 2
+  - NMW-218-🇺🇸US_7|2.0MB/s
+  - NMW-217-🇺🇸US_6|1.7MB/s
+  - NMW-219-🇺🇸US_8|1.1MB/s
+  - NMW-216-🇺🇸US_5|1.2MB/s
+  - NMW-245-🇳🇱NL_7|1.3MB/s
+  - ZH-022-US - zhuhai.uk 08
+  - NMW-228-🇺🇸US_10|1.1MB/s
+  - ZH-025-HK - zhuhai.uk
   - RP-010-🇺🇸 美国2|@ripaojiedian
-  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - PW-004-美国+CloudFlare节点
   - RP-009-🇺🇸 美国|@ripaojiedian
-  - ZH-010-US - zhuhai.uk 04
-  - ZH-016-US - zhuhai.uk 08
-  - 'NMW-064-🇬🇧 英国 | GBR #4'
-  - PW-006-罗马尼亚+V2CROSS.COM
+  - ZH-003-US - zhuhai.uk 02
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - ZH-023-US - zhuhai.uk 09
+  - ZH-011-US - zhuhai.uk 04
+  - ZH-021-US - zhuhai.uk 07
+  - NMW-277-🇺🇸 美国 | USA 16
   - RP-002-🇺🇸 美国1|@ripaojiedian
-  - PW-004-美国 V2CROSS.COM
-  - ZH-020-US - zhuhai.uk 10
-  - NMW-170-🇺🇸 美国 | USA 2
-  - NMW-171-🇺🇸US_5|1.4MB/s
-  - NMW-168-🇺🇸US_3|1.1MB/s
+  - NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-美国 V2CROSS.COM
+  - PW-003-美国+V2CROSS.COM
+  - NMW-196-🇺🇸 美国 | USA 12
+  - NMW-233-🇺🇸US_12|1.5MB/s
+  - NMW-243-🇺🇸US_19|3.0MB/s
+  - PW-011-美国 V2CROSS.COM
+  - NMW-278-🇺🇸 美国 | USA 17
+  - NMW-268-🇺🇸 美国 | USA
   - PW-015-美国 V2CROSS.COM
-  - PW-007-美国+V2CROSS.COM
-  - NMW-209-🇺🇸 美国 | USA 7
-  - NMW-208-🇺🇸 美国 | USA 6
-  - ZH-002-US - zhuhai.uk
-  - NMW-173-🇺🇸US_9|1.1MB/s
-  - NMW-172-🇺🇸US_8|1.1MB/s
-  - PW-003-美国 V2CROSS.COM
-  - 'NMW-157-🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - NMW-167-🇺🇸US_1|1.2MB/s
-  - PW-010-丹麦+V2CROSS.COM
-  - NMW-206-🇺🇸 美国 | USA 4
-  - NMW-207-🇺🇸 美国 | USA 5
-  - 'NMW-149-🏳[www.v2nodes.com] ss- #27'
-  - ZH-011-US - zhuhai.uk 05
-  - ZH-006-US - zhuhai.uk 02
-  - PW-018-美国 联合航空通信网络(北部通用)
-  - 'NMW-203-🇲🇽 墨西哥 | MEX #1'
-  - ZH-007-US - zhuhai.uk 03
-  - ZH-015-US - zhuhai.uk 07
-  - NMW-210-🇺🇸 美国 | USA 8
-  - NMW-150-🇺🇸[www.v2nodes.com] ss-US-1626...
-  - PW-008-乌克兰 V2CROSS.COM
-  - 'NMW-019-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - 'NMW-179-🇨🇦 加拿大 | CAN #1'
-  - NMW-180-🇨🇦 加拿大 | CAN 2
-  - PW-009-乌克兰+V2CROSS.COM
-  - PW-019-乌克兰+V2CROSS.COM
-  - ZH-001-CA - zhuhai.uk
-  - PW-011-乌克兰 V2CROSS.COM
-  - PW-014-乌克兰 V2CROSS.COM
-  - NMW-018-🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - 'NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - 'NMW-153-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - ZH-017-US - zhuhai.uk 09
-  - 'NMW-022-🏳[www.v2nodes.com] ss- #2'
-  - 'NMW-021-🏳[www.v2nodes.com] ss- #1'
-  - NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1559...
-  - 'NMW-151-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  - NMW-165-🇩🇪DE_4|2.1MB/s
-  - PW-001-美国+
-  - RP-018-🇯🇵 日本6|@ripaojiedian
+  - PW-010-美国 V2CROSS.COM
+  - NMW-274-🇺🇸 美国 | USA 10
+  - PW-000-美国 V2CROSS.COM
+  - NMW-230-🇺🇸US_11|1.4MB/s
+  - ZH-017-US - zhuhai.uk 06
+  - NMW-272-🇺🇸 美国 | USA 6
+  - NMW-271-🇺🇸 美国 | USA 5
+  - NMW-164-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - NMW-276-🇺🇸 美国 | USA 15
+  - 'NMW-273-🇺🇸 美国 | USA #7'
+  - PW-008-美国+联合航空通信网络(北部通用)
+  - NMW-270-🇺🇸 美国 | USA 4
+  - ZH-015-US - zhuhai.uk 05
+  - PW-013-伊朗+V2CROSS.COM
+  - ZH-000-US - zhuhai.uk
+  - 'NMW-275-🇺🇸 美国 | USA #11'
+  - 'NMW-180-🇨🇦 加拿大 | CAN #3'
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-009-乌克兰 V2CROSS.COM
+  - NMW-021-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - 'NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - NMW-177-🇨🇦 加拿大3|@ripaojiedian
+  - 'NMW-022-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - NMW-176-🇨🇦 加拿大2|@ripaojiedian
+  - 'NMW-283-🇨🇦 加拿大 | CAN #8'
+  - NMW-224-🇨🇦CA_1|1021KB/s
+  - NMW-231-🇨🇦CA_2|1.4MB/s
+  - 'NMW-023-🇨🇦 加拿大 | CAN #5'
+  - NMW-195-🇺🇸 美国 | USA 8
+  - PW-005-乌克兰 V2CROSS.COM
+  - NMW-249-🇨🇦 加拿大 | CAN 8
+  - 'NMW-026-🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - NMW-248-🇨🇦 加拿大 | CAN 7
+  - NMW-240-🇨🇦CA_3|2.0MB/s
+  - 'NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - 'NMW-168-🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  - 'NMW-167-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  - 'NMW-225-🇺🇸 美国 | USA #18'
+  - 'NMW-166-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  - 'NMW-165-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  - NMW-028-🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - ZH-010-US - zhuhai.uk 03
+  - NMW-253-🇨🇴 哥伦比亚 | COL
   - RP-005-🇯🇵 日本4|@ripaojiedian
   - RP-008-🇯🇵 日本1|@ripaojiedian
-  - RP-000-🇯🇵 日本3|@ripaojiedian
-  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-013-🇯🇵 日本5|@ripaojiedian
-  - 'NMW-099-🏳[www.v2nodes.com] ss- #17'
-  - 'NMW-100-🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  - ZH-028-JP - zhuhai.uk 02
-  - 'NMW-110-🏳[www.v2nodes.com] ss- #20'
-  - 'NMW-107-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  - 'NMW-104-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - 'NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 'NMW-106-🏳[www.v2nodes.com] ss- #18'
-  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - 'NMW-112-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  - 'NMW-114-🏳[www.v2nodes.com] ss- #21'
-  - NMW-098-🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 'NMW-105-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 'NMW-108-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - 'NMW-113-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - 'NMW-119-🏳[www.v2nodes.com] ss- #23'
-  - 'NMW-117-🏳[www.v2nodes.com] ss- #22'
-  - 'NMW-109-🏳[www.v2nodes.com] ss- #19'
-  - 'NMW-115-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  - 'NMW-103-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
-  - 'NMW-101-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 'NMW-102-🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - ZH-027-JP - zhuhai.uk
-  - 'NMW-069-🏳[www.v2nodes.com] ss- #10'
-  - 'NMW-072-🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
-  - NMW-066-🇬🇧[www.v2nodes.com] ss-GB-1625...
-  - 'NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 'NMW-070-🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-  - NMW-075-🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - 'NMW-068-🏳[www.v2nodes.com] ss- #9'
+  - 'NMW-125-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - 'NMW-124-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
+  - 'NMW-123-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - 'NMW-114-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 'NMW-129-🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  - 'NMW-119-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - 'NMW-130-🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - 'NMW-128-🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - 'NMW-131-🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  - 'NMW-127-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - 'NMW-113-🏳[www.v2nodes.com] ss- #3'
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - 'NMW-117-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - 'NMW-126-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - 'NMW-122-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - 'NMW-121-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - 'NMW-133-🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1058,210 +1124,210 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - PW-012-罗马尼亚+V2CROSS.COM
-  - ZH-018-GB - zhuhai.uk
-  - ZH-012-US - zhuhai.uk 06
-  - ZH-023-US - zhuhai.uk 11
+  - PW-012-丹麦 V2CROSS.COM
+  - NMW-269-🇺🇸 美国 | USA 2
+  - NMW-218-🇺🇸US_7|2.0MB/s
+  - NMW-217-🇺🇸US_6|1.7MB/s
+  - NMW-219-🇺🇸US_8|1.1MB/s
+  - NMW-216-🇺🇸US_5|1.2MB/s
+  - NMW-245-🇳🇱NL_7|1.3MB/s
+  - ZH-022-US - zhuhai.uk 08
+  - NMW-228-🇺🇸US_10|1.1MB/s
+  - ZH-025-HK - zhuhai.uk
   - RP-010-🇺🇸 美国2|@ripaojiedian
-  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - PW-004-美国+CloudFlare节点
   - RP-009-🇺🇸 美国|@ripaojiedian
-  - ZH-010-US - zhuhai.uk 04
-  - ZH-016-US - zhuhai.uk 08
-  - 'NMW-064-🇬🇧 英国 | GBR #4'
-  - PW-006-罗马尼亚+V2CROSS.COM
+  - ZH-003-US - zhuhai.uk 02
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - ZH-023-US - zhuhai.uk 09
+  - ZH-011-US - zhuhai.uk 04
+  - ZH-021-US - zhuhai.uk 07
+  - NMW-277-🇺🇸 美国 | USA 16
   - RP-002-🇺🇸 美国1|@ripaojiedian
-  - PW-004-美国 V2CROSS.COM
-  - ZH-020-US - zhuhai.uk 10
-  - NMW-170-🇺🇸 美国 | USA 2
-  - NMW-171-🇺🇸US_5|1.4MB/s
-  - NMW-168-🇺🇸US_3|1.1MB/s
+  - NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-美国 V2CROSS.COM
+  - PW-003-美国+V2CROSS.COM
+  - NMW-196-🇺🇸 美国 | USA 12
+  - NMW-233-🇺🇸US_12|1.5MB/s
+  - NMW-243-🇺🇸US_19|3.0MB/s
+  - PW-011-美国 V2CROSS.COM
+  - NMW-278-🇺🇸 美国 | USA 17
+  - NMW-268-🇺🇸 美国 | USA
   - PW-015-美国 V2CROSS.COM
-  - PW-007-美国+V2CROSS.COM
-  - NMW-209-🇺🇸 美国 | USA 7
-  - NMW-208-🇺🇸 美国 | USA 6
-  - ZH-002-US - zhuhai.uk
-  - NMW-173-🇺🇸US_9|1.1MB/s
-  - NMW-172-🇺🇸US_8|1.1MB/s
-  - PW-003-美国 V2CROSS.COM
-  - 'NMW-157-🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - NMW-167-🇺🇸US_1|1.2MB/s
-  - PW-010-丹麦+V2CROSS.COM
-  - NMW-206-🇺🇸 美国 | USA 4
-  - NMW-207-🇺🇸 美国 | USA 5
-  - 'NMW-149-🏳[www.v2nodes.com] ss- #27'
-  - ZH-011-US - zhuhai.uk 05
-  - ZH-006-US - zhuhai.uk 02
-  - PW-018-美国 联合航空通信网络(北部通用)
-  - 'NMW-203-🇲🇽 墨西哥 | MEX #1'
-  - ZH-007-US - zhuhai.uk 03
-  - ZH-015-US - zhuhai.uk 07
-  - NMW-210-🇺🇸 美国 | USA 8
-  - NMW-150-🇺🇸[www.v2nodes.com] ss-US-1626...
-  - PW-008-乌克兰 V2CROSS.COM
-  - 'NMW-019-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - 'NMW-179-🇨🇦 加拿大 | CAN #1'
-  - NMW-180-🇨🇦 加拿大 | CAN 2
-  - PW-009-乌克兰+V2CROSS.COM
-  - PW-019-乌克兰+V2CROSS.COM
-  - ZH-001-CA - zhuhai.uk
-  - PW-011-乌克兰 V2CROSS.COM
-  - PW-014-乌克兰 V2CROSS.COM
-  - NMW-018-🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - 'NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - 'NMW-153-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - ZH-017-US - zhuhai.uk 09
-  - 'NMW-022-🏳[www.v2nodes.com] ss- #2'
-  - 'NMW-021-🏳[www.v2nodes.com] ss- #1'
-  - NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1559...
-  - 'NMW-151-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  - NMW-165-🇩🇪DE_4|2.1MB/s
-  - PW-001-美国+
-  - RP-018-🇯🇵 日本6|@ripaojiedian
+  - PW-010-美国 V2CROSS.COM
+  - NMW-274-🇺🇸 美国 | USA 10
+  - PW-000-美国 V2CROSS.COM
+  - NMW-230-🇺🇸US_11|1.4MB/s
+  - ZH-017-US - zhuhai.uk 06
+  - NMW-272-🇺🇸 美国 | USA 6
+  - NMW-271-🇺🇸 美国 | USA 5
+  - NMW-164-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - NMW-276-🇺🇸 美国 | USA 15
+  - 'NMW-273-🇺🇸 美国 | USA #7'
+  - PW-008-美国+联合航空通信网络(北部通用)
+  - NMW-270-🇺🇸 美国 | USA 4
+  - ZH-015-US - zhuhai.uk 05
+  - PW-013-伊朗+V2CROSS.COM
+  - ZH-000-US - zhuhai.uk
+  - 'NMW-275-🇺🇸 美国 | USA #11'
+  - 'NMW-180-🇨🇦 加拿大 | CAN #3'
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-009-乌克兰 V2CROSS.COM
+  - NMW-021-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - 'NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - NMW-177-🇨🇦 加拿大3|@ripaojiedian
+  - 'NMW-022-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - NMW-176-🇨🇦 加拿大2|@ripaojiedian
+  - 'NMW-283-🇨🇦 加拿大 | CAN #8'
+  - NMW-224-🇨🇦CA_1|1021KB/s
+  - NMW-231-🇨🇦CA_2|1.4MB/s
+  - 'NMW-023-🇨🇦 加拿大 | CAN #5'
+  - NMW-195-🇺🇸 美国 | USA 8
+  - PW-005-乌克兰 V2CROSS.COM
+  - NMW-249-🇨🇦 加拿大 | CAN 8
+  - 'NMW-026-🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - NMW-248-🇨🇦 加拿大 | CAN 7
+  - NMW-240-🇨🇦CA_3|2.0MB/s
+  - 'NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - 'NMW-168-🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  - 'NMW-167-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  - 'NMW-225-🇺🇸 美国 | USA #18'
+  - 'NMW-166-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  - 'NMW-165-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  - NMW-028-🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - ZH-010-US - zhuhai.uk 03
+  - NMW-253-🇨🇴 哥伦比亚 | COL
   - RP-005-🇯🇵 日本4|@ripaojiedian
   - RP-008-🇯🇵 日本1|@ripaojiedian
-  - RP-000-🇯🇵 日本3|@ripaojiedian
-  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-013-🇯🇵 日本5|@ripaojiedian
-  - 'NMW-099-🏳[www.v2nodes.com] ss- #17'
-  - 'NMW-100-🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  - ZH-028-JP - zhuhai.uk 02
-  - 'NMW-110-🏳[www.v2nodes.com] ss- #20'
-  - 'NMW-107-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  - 'NMW-104-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - 'NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 'NMW-106-🏳[www.v2nodes.com] ss- #18'
-  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - 'NMW-112-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  - 'NMW-114-🏳[www.v2nodes.com] ss- #21'
-  - NMW-098-🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 'NMW-105-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 'NMW-108-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - 'NMW-113-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - 'NMW-119-🏳[www.v2nodes.com] ss- #23'
-  - 'NMW-117-🏳[www.v2nodes.com] ss- #22'
-  - 'NMW-109-🏳[www.v2nodes.com] ss- #19'
-  - 'NMW-115-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  - 'NMW-103-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
-  - 'NMW-101-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 'NMW-102-🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - ZH-027-JP - zhuhai.uk
-  - 'NMW-069-🏳[www.v2nodes.com] ss- #10'
-  - 'NMW-072-🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
-  - NMW-066-🇬🇧[www.v2nodes.com] ss-GB-1625...
-  - 'NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 'NMW-070-🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-  - NMW-075-🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - 'NMW-068-🏳[www.v2nodes.com] ss- #9'
+  - 'NMW-125-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - 'NMW-124-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
+  - 'NMW-123-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - 'NMW-114-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 'NMW-129-🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  - 'NMW-119-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - 'NMW-130-🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - 'NMW-128-🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - 'NMW-131-🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  - 'NMW-127-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - 'NMW-113-🏳[www.v2nodes.com] ss- #3'
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - 'NMW-117-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - 'NMW-126-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - 'NMW-122-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - 'NMW-121-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - 'NMW-133-🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   - DIRECT
 - name: GLOBAL_SELECT
   type: select
   proxies:
-  - PW-012-罗马尼亚+V2CROSS.COM
-  - ZH-018-GB - zhuhai.uk
-  - ZH-012-US - zhuhai.uk 06
-  - ZH-023-US - zhuhai.uk 11
+  - PW-012-丹麦 V2CROSS.COM
+  - NMW-269-🇺🇸 美国 | USA 2
+  - NMW-218-🇺🇸US_7|2.0MB/s
+  - NMW-217-🇺🇸US_6|1.7MB/s
+  - NMW-219-🇺🇸US_8|1.1MB/s
+  - NMW-216-🇺🇸US_5|1.2MB/s
+  - NMW-245-🇳🇱NL_7|1.3MB/s
+  - ZH-022-US - zhuhai.uk 08
+  - NMW-228-🇺🇸US_10|1.1MB/s
+  - ZH-025-HK - zhuhai.uk
   - RP-010-🇺🇸 美国2|@ripaojiedian
-  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - PW-004-美国+CloudFlare节点
   - RP-009-🇺🇸 美国|@ripaojiedian
-  - ZH-010-US - zhuhai.uk 04
-  - ZH-016-US - zhuhai.uk 08
-  - 'NMW-064-🇬🇧 英国 | GBR #4'
-  - PW-006-罗马尼亚+V2CROSS.COM
+  - ZH-003-US - zhuhai.uk 02
+  - RP-006-🇺🇸 美国3|@ripaojiedian
+  - ZH-023-US - zhuhai.uk 09
+  - ZH-011-US - zhuhai.uk 04
+  - ZH-021-US - zhuhai.uk 07
+  - NMW-277-🇺🇸 美国 | USA 16
   - RP-002-🇺🇸 美国1|@ripaojiedian
-  - PW-004-美国 V2CROSS.COM
-  - ZH-020-US - zhuhai.uk 10
-  - NMW-170-🇺🇸 美国 | USA 2
-  - NMW-171-🇺🇸US_5|1.4MB/s
-  - NMW-168-🇺🇸US_3|1.1MB/s
+  - NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1626...
+  - PW-002-美国 V2CROSS.COM
+  - PW-003-美国+V2CROSS.COM
+  - NMW-196-🇺🇸 美国 | USA 12
+  - NMW-233-🇺🇸US_12|1.5MB/s
+  - NMW-243-🇺🇸US_19|3.0MB/s
+  - PW-011-美国 V2CROSS.COM
+  - NMW-278-🇺🇸 美国 | USA 17
+  - NMW-268-🇺🇸 美国 | USA
   - PW-015-美国 V2CROSS.COM
-  - PW-007-美国+V2CROSS.COM
-  - NMW-209-🇺🇸 美国 | USA 7
-  - NMW-208-🇺🇸 美国 | USA 6
-  - ZH-002-US - zhuhai.uk
-  - NMW-173-🇺🇸US_9|1.1MB/s
-  - NMW-172-🇺🇸US_8|1.1MB/s
-  - PW-003-美国 V2CROSS.COM
-  - 'NMW-157-🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - NMW-167-🇺🇸US_1|1.2MB/s
-  - PW-010-丹麦+V2CROSS.COM
-  - NMW-206-🇺🇸 美国 | USA 4
-  - NMW-207-🇺🇸 美国 | USA 5
-  - 'NMW-149-🏳[www.v2nodes.com] ss- #27'
-  - ZH-011-US - zhuhai.uk 05
-  - ZH-006-US - zhuhai.uk 02
-  - PW-018-美国 联合航空通信网络(北部通用)
-  - 'NMW-203-🇲🇽 墨西哥 | MEX #1'
-  - ZH-007-US - zhuhai.uk 03
-  - ZH-015-US - zhuhai.uk 07
-  - NMW-210-🇺🇸 美国 | USA 8
-  - NMW-150-🇺🇸[www.v2nodes.com] ss-US-1626...
-  - PW-008-乌克兰 V2CROSS.COM
-  - 'NMW-019-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - 'NMW-179-🇨🇦 加拿大 | CAN #1'
-  - NMW-180-🇨🇦 加拿大 | CAN 2
-  - PW-009-乌克兰+V2CROSS.COM
-  - PW-019-乌克兰+V2CROSS.COM
-  - ZH-001-CA - zhuhai.uk
-  - PW-011-乌克兰 V2CROSS.COM
-  - PW-014-乌克兰 V2CROSS.COM
-  - NMW-018-🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - 'NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 'NMW-152-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - 'NMW-153-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  - NMW-017-🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - ZH-017-US - zhuhai.uk 09
-  - 'NMW-022-🏳[www.v2nodes.com] ss- #2'
-  - 'NMW-021-🏳[www.v2nodes.com] ss- #1'
-  - NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1559...
-  - 'NMW-151-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  - NMW-165-🇩🇪DE_4|2.1MB/s
-  - PW-001-美国+
-  - RP-018-🇯🇵 日本6|@ripaojiedian
+  - PW-010-美国 V2CROSS.COM
+  - NMW-274-🇺🇸 美国 | USA 10
+  - PW-000-美国 V2CROSS.COM
+  - NMW-230-🇺🇸US_11|1.4MB/s
+  - ZH-017-US - zhuhai.uk 06
+  - NMW-272-🇺🇸 美国 | USA 6
+  - NMW-271-🇺🇸 美国 | USA 5
+  - NMW-164-🇺🇸[www.v2nodes.com] ss-US-1626...
+  - NMW-276-🇺🇸 美国 | USA 15
+  - 'NMW-273-🇺🇸 美国 | USA #7'
+  - PW-008-美国+联合航空通信网络(北部通用)
+  - NMW-270-🇺🇸 美国 | USA 4
+  - ZH-015-US - zhuhai.uk 05
+  - PW-013-伊朗+V2CROSS.COM
+  - ZH-000-US - zhuhai.uk
+  - 'NMW-275-🇺🇸 美国 | USA #11'
+  - 'NMW-180-🇨🇦 加拿大 | CAN #3'
+  - PW-007-乌克兰 V2CROSS.COM
+  - PW-009-乌克兰 V2CROSS.COM
+  - NMW-021-🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - 'NMW-025-🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - NMW-177-🇨🇦 加拿大3|@ripaojiedian
+  - 'NMW-022-🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - NMW-020-🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - NMW-176-🇨🇦 加拿大2|@ripaojiedian
+  - 'NMW-283-🇨🇦 加拿大 | CAN #8'
+  - NMW-224-🇨🇦CA_1|1021KB/s
+  - NMW-231-🇨🇦CA_2|1.4MB/s
+  - 'NMW-023-🇨🇦 加拿大 | CAN #5'
+  - NMW-195-🇺🇸 美国 | USA 8
+  - PW-005-乌克兰 V2CROSS.COM
+  - NMW-249-🇨🇦 加拿大 | CAN 8
+  - 'NMW-026-🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - NMW-248-🇨🇦 加拿大 | CAN 7
+  - NMW-240-🇨🇦CA_3|2.0MB/s
+  - 'NMW-024-🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - 'NMW-168-🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+  - 'NMW-167-🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  - 'NMW-225-🇺🇸 美国 | USA #18'
+  - 'NMW-166-🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  - 'NMW-165-🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  - NMW-028-🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - ZH-010-US - zhuhai.uk 03
+  - NMW-253-🇨🇴 哥伦比亚 | COL
   - RP-005-🇯🇵 日本4|@ripaojiedian
   - RP-008-🇯🇵 日本1|@ripaojiedian
-  - RP-000-🇯🇵 日本3|@ripaojiedian
-  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-011-🇯🇵 日本2|@ripaojiedian
+  - RP-014-🇯🇵 日本|@ripaojiedian
   - RP-013-🇯🇵 日本5|@ripaojiedian
-  - 'NMW-099-🏳[www.v2nodes.com] ss- #17'
-  - 'NMW-100-🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  - ZH-028-JP - zhuhai.uk 02
-  - 'NMW-110-🏳[www.v2nodes.com] ss- #20'
-  - 'NMW-107-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
-  - 'NMW-104-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - 'NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 'NMW-106-🏳[www.v2nodes.com] ss- #18'
-  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
-  - 'NMW-112-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  - 'NMW-114-🏳[www.v2nodes.com] ss- #21'
-  - NMW-098-🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 'NMW-105-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 'NMW-108-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - 'NMW-113-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - 'NMW-119-🏳[www.v2nodes.com] ss- #23'
-  - 'NMW-117-🏳[www.v2nodes.com] ss- #22'
-  - 'NMW-109-🏳[www.v2nodes.com] ss- #19'
-  - 'NMW-115-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
-  - 'NMW-103-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
-  - 'NMW-101-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 'NMW-102-🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - ZH-027-JP - zhuhai.uk
-  - 'NMW-069-🏳[www.v2nodes.com] ss- #10'
-  - 'NMW-072-🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
-  - NMW-066-🇬🇧[www.v2nodes.com] ss-GB-1625...
-  - 'NMW-076-🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 'NMW-070-🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
-  - NMW-075-🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - 'NMW-068-🏳[www.v2nodes.com] ss- #9'
+  - 'NMW-125-🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - 'NMW-124-🇯🇵[www.v2nodes.com] ss-JP-1625... #12'
+  - 'NMW-123-🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - NMW-111-🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - 'NMW-114-🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 'NMW-129-🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  - 'NMW-119-🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  - 'NMW-130-🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
+  - 'NMW-120-🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - 'NMW-128-🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - 'NMW-131-🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  - 'NMW-127-🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - 'NMW-113-🏳[www.v2nodes.com] ss- #3'
+  - RP-000-🇯🇵 日本3|@ripaojiedian
+  - 'NMW-117-🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  - 'NMW-118-🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - 'NMW-126-🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - 'NMW-122-🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - 'NMW-116-🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - 'NMW-121-🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - 'NMW-133-🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   - DIRECT
 rules:
 - DOMAIN,localhost,DIRECT
